@@ -5,7 +5,7 @@ Factory:
 <img width="1023" height="183" alt="image" src="https://github.com/user-attachments/assets/c86e1992-41d1-4ca5-9e8a-e8a9aef6228b" />
 
 Prototype:
-<img width="1023" height="234" alt="image" src="https://github.com/user-attachments/assets/f007c554-9b9d-4bc7-9d90-646ae2ebb175" />
+<img width="1023" height="236" alt="image" src="https://github.com/user-attachments/assets/e9e4a5e9-f824-4b61-88ca-a792e65ac697" />
 
 Singleton:
 <img width="1024" height="234" alt="image" src="https://github.com/user-attachments/assets/c9e538f4-fb27-4bd4-b0fd-91c1469d708c" />
