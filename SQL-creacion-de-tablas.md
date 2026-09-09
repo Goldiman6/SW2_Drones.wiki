@@ -44,6 +44,7 @@ CREATE TABLE mision (
 );
 
 //Tabla Intermedia
+
 CREATE TABLE mision_drones (
     id_mision VARCHAR(50),
     id_drone VARCHAR(50) UNIQUE,
