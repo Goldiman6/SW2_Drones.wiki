@@ -215,65 +215,6 @@ La clave primaria compuesta `(id_mision, id_drone)` evita registrar dos veces la
 
 ---
 
-# 🔗 Relaciones entre las tablas
-
-El modelo de datos puede resumirse de la siguiente manera:
-
-```text
-                         ┌─────────────────────┐
-                         │       drones        │
-                         ├─────────────────────┤
-                         │ id (PK)             │
-                         │ serial              │
-                         │ modelo              │
-                         │ fabricante          │
-                         │ peso                │
-                         └──────────┬──────────┘
-                                    │
-                    ┌───────────────┼────────────────┐
-                    │               │                │
-                    │               │                │
-                    ▼               ▼                ▼
-          ┌────────────────┐ ┌───────────────┐ ┌───────────────┐
-          │drones_agricultura│ │drones_vigilancia│ │    sensor     │
-          ├────────────────┤ ├───────────────┤ ├───────────────┤
-          │ id_drone (PK/FK)│ │ id_drone (PK/FK)│ │ id (PK)       │
-          │ capacidad_tanque│ │ deteccion_termica│ │ tipo          │
-          └────────────────┘ └───────────────┘ │ fabricante    │
-                                               │ id_drone (FK) │
-                                               └───────────────┘
-
-                         ┌─────────────────────┐
-                         │       piloto        │
-                         ├─────────────────────┤
-                         │ id (PK)             │
-                         │ nombre              │
-                         │ licencia            │
-                         │ telefono            │
-                         │ id_drone (FK)       │
-                         └─────────────────────┘
-
-                         ┌─────────────────────┐
-                         │       mision        │
-                         ├─────────────────────┤
-                         │ id (PK)             │
-                         │ nombre              │
-                         │ ubicacion           │
-                         │ fecha               │
-                         └──────────┬──────────┘
-                                    │
-                                    │ N:M
-                                    ▼
-                         ┌─────────────────────┐
-                         │   mision_drones     │
-                         ├─────────────────────┤
-                         │ id_mision (PK/FK)   │
-                         │ id_drone (PK/FK)    │
-                         └──────────┬──────────┘
-                                    │
-                                    ▼
-                                  drones
-```
 
 ## 📌 Resumen de relaciones
 
@@ -289,17 +230,3 @@ El modelo de datos puede resumirse de la siguiente manera:
 
 > **Nota:** La cardinalidad exacta de `piloto` depende de las reglas del negocio. Con el diseño actual, un `id_drone` no puede repetirse en `piloto`, pero varios pilotos podrían tener `id_drone = NULL`.
 
----
-
-## ⚙️ Consideraciones de diseño
-
-El modelo utiliza **claves primarias (PK)** para identificar de forma única cada registro y **claves foráneas (FK)** para mantener la integridad referencial entre las tablas.
-
-También se utilizan diferentes acciones al eliminar registros:
-
-- **`ON DELETE CASCADE`**: elimina automáticamente los registros dependientes.
-- **`ON DELETE SET NULL`**: conserva el registro dependiente, pero elimina su asociación con el registro principal.
-- **`UNIQUE`**: evita valores duplicados en campos que deben ser únicos.
-- **`NOT NULL`**: obliga a que un campo tenga un valor.
-
-Este diseño permite mantener separada la información general de los drones de sus características especializadas, sensores, pilotos y misiones, facilitando el mantenimiento y la escalabilidad de la base de datos.
