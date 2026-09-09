@@ -36,7 +36,6 @@ CREATE TABLE drones (
 
 Esta tabla representa los drones especializados en **actividades agrícolas**.
 
-Se utiliza una relación de tipo **1:1** con la tabla `drones`, ya que `id_drone` es al mismo tiempo clave primaria y clave foránea.
 
 ```sql
 CREATE TABLE drones_agricultura (
@@ -62,8 +61,8 @@ CREATE TABLE drones_agricultura (
 ---
 
 ## 3. Tabla `drones_vigilancia`
+Esta tabla representa los drones especializados en **actividades de vigilancia**.
 
-Almacena las características específicas de los drones utilizados para **vigilancia**.
 
 ```sql
 CREATE TABLE drones_vigilancia (
@@ -148,13 +147,13 @@ CREATE TABLE sensor (
 | `fabricante` | `VARCHAR(100)` | — | Fabricante del sensor |
 | `id_drone` | `VARCHAR(50)` | `NOT NULL`, `FOREIGN KEY` | Dron al que pertenece |
 
-Un dron puede tener **varios sensores**, mientras que cada sensor pertenece a un único dron.
+Un dron puede tener varios sensores, mientras que cada sensor pertenece a un único dron.
 
 ---
 
 ## 6. Tabla `mision`
 
-La tabla `mision` registra las misiones realizadas o planificadas por los drones.
+La tabla `mision` registra las misiones realizadas o planificadas para los drones.
 
 ```sql
 CREATE TABLE mision (
@@ -228,5 +227,5 @@ La clave primaria compuesta `(id_mision, id_drone)` evita registrar dos veces la
 | `drones` → `mision_drones` | 1:N | Un dron puede participar en varias misiones |
 | `mision` ↔ `drones` | N:M | Relación muchos a muchos mediante `mision_drones` |
 
-> **Nota:** La cardinalidad exacta de `piloto` depende de las reglas del negocio. Con el diseño actual, un `id_drone` no puede repetirse en `piloto`, pero varios pilotos podrían tener `id_drone = NULL`.
+
 
