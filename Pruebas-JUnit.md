@@ -1,3 +1,9 @@
+Decorator:
+<img width="1076" height="250" alt="image" src="https://github.com/user-attachments/assets/da2b0a55-04ab-464a-bdaf-32ab5252ac44" />
+
+Bridge:
+<img width="1080" height="234" alt="image" src="https://github.com/user-attachments/assets/9945c2a3-4713-451c-8094-d09252e0d0d3" />
+
 Builder:
 <img width="1023" height="170" alt="image" src="https://github.com/user-attachments/assets/3358a79d-19cb-4b51-955f-31b7253ade9f" />
 
