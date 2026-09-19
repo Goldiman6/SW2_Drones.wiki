@@ -1,3 +1,7 @@
+Composite:
+<img width="1097" height="483" alt="image" src="https://github.com/user-attachments/assets/7b8debc1-65ba-4752-bb68-7888782880ea" />
+
+
 Decorator:
 <img width="1076" height="250" alt="image" src="https://github.com/user-attachments/assets/da2b0a55-04ab-464a-bdaf-32ab5252ac44" />
 
