@@ -1,5 +1,5 @@
 Composite:
-<img width="1097" height="483" alt="image" src="https://github.com/user-attachments/assets/7b8debc1-65ba-4752-bb68-7888782880ea" />
+<img width="1097" height="300" alt="image" src="https://github.com/user-attachments/assets/7b8debc1-65ba-4752-bb68-7888782880ea" />
 
 
 Decorator:
