@@ -1,3 +1,7 @@
+Adapter:
+<img width="1095" height="300" alt="image" src="https://github.com/user-attachments/assets/3a5e47cd-a4fd-4b34-b286-e5fbc2dea5b2" />
+
+
 Composite:
 <img width="1097" height="300" alt="image" src="https://github.com/user-attachments/assets/7b8debc1-65ba-4752-bb68-7888782880ea" />
 
