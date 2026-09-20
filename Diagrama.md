@@ -1,1 +1,1 @@
-<img width="100%" height="100%" alt="DiagramaDrones drawio" src="https://github.com/user-attachments/assets/d1d326a6-e9e8-465e-9289-14b74bcac58b" />
+<img width="100%" height="100%" alt="DiagramaDrones drawio (2)" src="https://github.com/user-attachments/assets/4f1e5c28-d8e1-420f-8f84-e1eeed90c2a6" />
