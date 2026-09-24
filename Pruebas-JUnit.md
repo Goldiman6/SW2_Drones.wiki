@@ -1,3 +1,9 @@
+Facade:
+<img width="1509" height="395" alt="image" src="https://github.com/user-attachments/assets/7f3a5756-613c-4b4d-bc50-97e3ae6d4ba5" />
+
+Proxy:
+<img width="1507" height="358" alt="image" src="https://github.com/user-attachments/assets/cc6c343a-4225-4f5a-8bfe-05de3497108b" />
+
 Adapter:
 <img width="1095" height="300" alt="image" src="https://github.com/user-attachments/assets/3a5e47cd-a4fd-4b34-b286-e5fbc2dea5b2" />
 
